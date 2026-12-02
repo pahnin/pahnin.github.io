@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-labelledby="t">
+  <title id="t">Gaming LED CPU with joystick</title>
+  <ellipse cx="110" cy="158" rx="86" ry="7" fill="#2c2c2c" opacity="0.08"/>
+  <rect x="46" y="22" width="76" height="128" rx="10" fill="#2c2c2c"/>
+  <rect x="56" y="32" width="56" height="14" rx="4" fill="#3a3a3a"/>
+  <rect x="56" y="54" width="56" height="86" rx="6" fill="#1c1c1c"/>
+  <rect x="60" y="58" width="48" height="8" rx="3" fill="#7a5a9a"/>
+  <rect x="60" y="70" width="48" height="8" rx="3" fill="#5a7a6a"/>
+  <rect x="60" y="82" width="48" height="8" rx="3" fill="#6a7a9a"/>
+  <rect x="60" y="94" width="48" height="8" rx="3" fill="#a86a5a"/>
+  <circle cx="84" cy="138" r="7" fill="#5a7a6a"/>
+  <path d="M138 148 L138 96" stroke="#2c2c2c" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="138" cy="90" r="13" fill="#7a5a9a"/>
+  <circle cx="138" cy="90" r="6" fill="#faf9f6"/>
+  <path d="M138 148 L172 148 L172 128" stroke="#2c2c2c" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="172" cy="122" r="11" fill="#7a5a9a"/>
+</svg>

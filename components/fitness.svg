@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" role="img" aria-labelledby="t">
+  <title id="t">Man bench pressing</title>
+  <ellipse cx="110" cy="150" rx="90" ry="6" fill="#2c2c2c" opacity="0.08"/>
+  <rect x="40" y="96" width="140" height="10" rx="4" fill="#5a7a6a"/>
+  <rect x="48" y="106" width="12" height="32" fill="#3f5570"/>
+  <rect x="160" y="106" width="12" height="32" fill="#3f5570"/>
+  <circle cx="60" cy="76" r="14" fill="#e8b88a"/>
+  <path d="M50 72 C52 60 68 56 74 58 C66 60 60 64 58 74 Z" fill="#5a3a2a"/>
+  <rect x="72" y="66" width="92" height="20" rx="9" fill="#3f5570"/>
+  <path d="M88 66 L88 40 L100 40 L100 66" fill="#e8b88a"/>
+  <path d="M132 66 L132 40 L144 40 L144 66" fill="#e8b88a"/>
+  <rect x="30" y="34" width="160" height="6" rx="3" fill="#2c2c2c"/>
+  <rect x="24" y="24" width="14" height="26" rx="3" fill="#6a7a9a"/>
+  <rect x="182" y="24" width="14" height="26" rx="3" fill="#6a7a9a"/>
+  <rect x="44" y="27" width="8" height="20" rx="2" fill="#8a6a8a"/>
+  <rect x="168" y="27" width="8" height="20" rx="2" fill="#8a6a8a"/>
+</svg>

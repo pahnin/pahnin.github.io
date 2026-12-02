@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 130" role="img" aria-labelledby="t">
+  <title id="t">Car</title>
+  <ellipse cx="110" cy="112" rx="88" ry="8" fill="#2c2c2c" opacity="0.08"/>
+  <path d="M18 86 C22 70 40 62 62 60 L78 42 C82 36 90 32 100 32 L138 32 C148 32 154 38 158 46 L166 62 C188 64 204 72 208 88 L210 94 L8 94 L10 88 Z" fill="#5a7a6a"/>
+  <path d="M84 40 L76 60 L112 60 L112 40 Z" fill="#dbe7e2"/>
+  <path d="M118 40 L118 60 L152 60 L162 46 C156 38 150 36 140 36 Z" fill="#dbe7e2"/>
+  <rect x="8" y="86" width="204" height="14" rx="6" fill="#4a6a5a"/>
+  <circle cx="58" cy="98" r="17" fill="#2c2c2c"/>
+  <circle cx="58" cy="98" r="8" fill="#faf9f6"/>
+  <circle cx="162" cy="98" r="17" fill="#2c2c2c"/>
+  <circle cx="162" cy="98" r="8" fill="#faf9f6"/>
+  <rect x="188" y="70" width="16" height="6" rx="3" fill="#f3d97a"/>
+  <rect x="8" y="70" width="10" height="6" rx="3" fill="#e07a5a"/>
+</svg>

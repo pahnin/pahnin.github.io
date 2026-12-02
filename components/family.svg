@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-labelledby="t">
+  <title id="t">Man and woman dancing</title>
+  <ellipse cx="110" cy="158" rx="84" ry="7" fill="#2c2c2c" opacity="0.08"/>
+  <path d="M42 84 L36 128 L46 128 L52 88 Z" fill="#3f5570"/>
+  <path d="M72 84 L80 124 L70 128 L64 88 Z" fill="#3f5570"/>
+  <ellipse cx="38" cy="132" rx="10" ry="6" fill="#2c2c2c"/>
+  <ellipse cx="77" cy="128" rx="10" ry="6" fill="#2c2c2c"/>
+  <rect x="44" y="54" width="32" height="34" rx="9" fill="#5a7a6a"/>
+  <path d="M46 62 L22 76" stroke="#5a7a6a" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="20" cy="77" r="7" fill="#e8b88a"/>
+  <path d="M74 60 L104 30" stroke="#5a7a6a" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="58" cy="38" r="18" fill="#e8b88a"/>
+  <path d="M40 32 C42 18 74 18 76 32 C64 24 50 24 40 32 Z" fill="#5a3a2a"/>
+  <circle cx="52" cy="38" r="2.4" fill="#2c2c2c"/>
+  <circle cx="64" cy="38" r="2.4" fill="#2c2c2c"/>
+  <path d="M53 45 Q58 49 63 45" stroke="#2c2c2c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M158 104 L150 128 L160 130 L166 104 Z" fill="#e8b88a"/>
+  <path d="M186 104 L194 124 L184 128 L178 104 Z" fill="#e8b88a"/>
+  <ellipse cx="154" cy="131" rx="10" ry="6" fill="#2c2c2c"/>
+  <ellipse cx="191" cy="127" rx="10" ry="6" fill="#2c2c2c"/>
+  <path d="M146 66 L136 106 L182 106 L172 66 Z" fill="#a86a5a"/>
+  <path d="M146 66 L172 66 L170 86 L148 86 Z" fill="#a86a5a"/>
+  <path d="M150 60 L112 32" stroke="#a86a5a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M174 66 L200 78" stroke="#a86a5a" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="202" cy="79" r="7" fill="#e8b88a"/>
+  <circle cx="160" cy="40" r="18" fill="#e8b88a"/>
+  <path d="M142 36 C144 20 176 20 178 36 C168 27 152 27 142 36 Z" fill="#4a2f22"/>
+  <circle cx="160" cy="19" r="7" fill="#4a2f22"/>
+  <circle cx="153" cy="40" r="2.4" fill="#2c2c2c"/>
+  <circle cx="167" cy="40" r="2.4" fill="#2c2c2c"/>
+  <path d="M155 47 Q160 51 165 47" stroke="#2c2c2c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <circle cx="110" cy="28" r="8" fill="#e8b88a"/>
+</svg>

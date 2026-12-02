@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" role="img" aria-labelledby="t">
+  <title id="t">Mountain road with motorcycle</title>
+  <circle cx="176" cy="32" r="14" fill="#f3d97a"/>
+  <path d="M0 92 L44 40 L84 92 Z" fill="#5a7a6a" opacity="0.55"/>
+  <path d="M60 92 L118 22 L176 92 Z" fill="#5a7a6a" opacity="0.75"/>
+  <path d="M120 92 L168 52 L220 92 Z" fill="#5a7a6a" opacity="0.5"/>
+  <path d="M0 118 C60 104 150 104 220 120 L220 160 L0 160 Z" fill="#faf9f6"/>
+  <path d="M0 128 C70 112 160 112 220 126 L220 160 L0 160 Z" fill="#a98d5f"/>
+  <path d="M40 118 C90 108 150 108 210 120" stroke="#faf9f6" stroke-width="3" stroke-dasharray="8 8" fill="none"/>
+  <circle cx="118" cy="112" r="6" fill="#2c2c2c"/>
+  <circle cx="150" cy="112" r="6" fill="#2c2c2c"/>
+  <path d="M118 112 L132 96 L142 96 L150 112" fill="none" stroke="#a98d5f" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M128 96 L126 82 L140 82" fill="none" stroke="#2c2c2c" stroke-width="3" stroke-linecap="round"/>
+</svg>
